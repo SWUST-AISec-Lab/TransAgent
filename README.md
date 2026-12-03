@@ -1,6 +1,6 @@
 # TransAgent
 
-Official implementation of **TransAgent: A Plug-and-Play Agent for Finding Optimal Input Transformations in Adversarial Attacks**.
+Official implementation of **Plug-and-Play Planning of Input Transformations for Transfer Attacks** (TransAgent).
 
 ## Environment
 
